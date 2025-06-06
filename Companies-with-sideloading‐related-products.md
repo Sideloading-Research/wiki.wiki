@@ -1,6 +1,6 @@
 Note: we don't necessarily endorse these companies. Just collecting the list of them here. 
 
-# Active
+# Sideloading is the main functionality
 
 ## https://www.delphi.ai/
 
@@ -17,10 +17,6 @@ Note: we don't necessarily endorse these companies. Just collecting the list of 
 - seems they want to combine it with blockchain, which is an interesting idea
 - the CEO is clearly an immortalist (he published a book on the topic back in 2020)
 - they hire on remote positions. So, if any of you guys seek employment in the space, it may be worth applying.
-
-## https://www.naturaumana.ai/
-
-- very early stage, unclear if they will allow creating custom sideloads 
 
 ## https://clonfy.ai/
 
@@ -39,8 +35,16 @@ Note: we don't necessarily endorse these companies. Just collecting the list of 
 
 - seems to be a rather primitive offering (video recordings)
 
+# Additional services
+
+## https://www.naturaumana.ai/
+
+- develop hardware for communication with "AI people"
+- very early stage, unclear if they will allow creating custom sideloads 
+
 ## https://www.openhumans.org/
 
+- non-profit
 - no sideloads, but offers personal data storage
 
 ## https://corticallabs.com/
