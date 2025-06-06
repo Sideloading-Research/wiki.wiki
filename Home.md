@@ -1,3 +1,3 @@
 The list of pages:
 
-- [[Commercial companies about sideloading]]
+- [[Companies with sideloading‐related products]]
