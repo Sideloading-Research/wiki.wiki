@@ -27,3 +27,9 @@ https://clonfy.ai/
 https://virtperson.net/
 
 - Russian only
+
+# Replika
+
+https://replika.ai/
+
+- the earliest company in the space. Abandoned the idea, and now is offering virtual girlfriends 
