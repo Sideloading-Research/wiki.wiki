@@ -51,7 +51,7 @@ Note: we don't necessarily endorse these companies. Just collecting the list of 
 
 ## https://chatgpt.com/gpts
 
-- free creation, but has to be a paid user to host
+- free creation, but have to pay to continue to host
 - supports top AIs
 - large amount of data
 
