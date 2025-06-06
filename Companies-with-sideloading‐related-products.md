@@ -42,6 +42,12 @@ https://www.storyfile.com/
 
 - seems to be a rather primitive offering (video recordings)
 
+## Openhumans
+
+https://www.openhumans.org/
+
+- no sideloads, but offers personal data storage
+
 # Dead or pivoted to another topic
 
 ## Replika
