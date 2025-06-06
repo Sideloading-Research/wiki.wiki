@@ -1,5 +1,12 @@
 Note: we don't necessarily endorse these companies. Just collecting the list of them here. 
 
+# Delphi
+
+https://www.delphi.ai/
+
+- They claim to support large amount of training data
+- In general, seems to be rather advanced.
+
 # Sensay
 
 https://sensay.io/
@@ -8,3 +15,9 @@ https://sensay.io/
 - seems they want to combine it with blockchain, which is an interesting idea
 - the CEO is clearly an immortalist (he published a book on the topic back in 2020)
 - they hire on remote positions. So, if any of you guys seek employment in the space, it may be worth applying.
+
+# Clonfy
+
+https://clonfy.ai/
+
+- Spanish only
