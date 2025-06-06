@@ -57,3 +57,9 @@ https://replika.ai/
 ## Botify AI
 
 - dead
+
+## Exclone
+
+http://www.exclone.com/
+
+- dead
