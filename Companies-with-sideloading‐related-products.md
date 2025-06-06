@@ -24,6 +24,12 @@ https://sensay.io/
 - the CEO is clearly an immortalist (he published a book on the topic back in 2020)
 - they hire on remote positions. So, if any of you guys seek employment in the space, it may be worth applying.
 
+## Natura Umana
+
+https://www.naturaumana.ai/
+
+- very early stage, unclear if they will allow creating custom sideloads 
+
 ## Clonfy
 
 https://clonfy.ai/
