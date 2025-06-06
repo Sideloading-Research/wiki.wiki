@@ -21,3 +21,9 @@ https://sensay.io/
 https://clonfy.ai/
 
 - Spanish only
+
+# Virtperson
+
+https://virtperson.net/
+
+- Russian only
