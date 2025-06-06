@@ -32,6 +32,10 @@ https://virtperson.net/
 
 # Dead or pivoted to another topic
 
+## Storyfile
+
+https://www.storyfile.com/
+
 ## Replika
 
 https://replika.ai/
