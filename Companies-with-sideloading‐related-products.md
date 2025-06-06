@@ -63,3 +63,9 @@ https://replika.ai/
 http://www.exclone.com/
 
 - dead
+
+## Deepbrainai
+
+https://rememory.deepbrainai.io/en
+
+- pivoted to simple video avatars etc
