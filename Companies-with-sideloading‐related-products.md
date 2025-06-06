@@ -36,6 +36,12 @@ https://virtperson.net/
 
 - Russian only
 
+## Vechnost (Вечность)
+
+https://birch-league.com/
+
+- Russian only
+
 ## Storyfile
 
 https://www.storyfile.com/
