@@ -1,13 +1,15 @@
 Note: we don't necessarily endorse these companies. Just collecting the list of them here. 
 
-# Delphi
+# Active
+
+## Delphi
 
 https://www.delphi.ai/
 
 - They claim to support large amount of training data
 - In general, seems to be rather advanced.
 
-# Sensay
+## Sensay
 
 https://sensay.io/
 
@@ -16,20 +18,26 @@ https://sensay.io/
 - the CEO is clearly an immortalist (he published a book on the topic back in 2020)
 - they hire on remote positions. So, if any of you guys seek employment in the space, it may be worth applying.
 
-# Clonfy
+## Clonfy
 
 https://clonfy.ai/
 
 - Spanish only
 
-# Virtperson
+## Virtperson
 
 https://virtperson.net/
 
 - Russian only
 
-# Replika
+# Dead or pivoted to another topic
+
+## Replika
 
 https://replika.ai/
 
 - the earliest company in the space. Abandoned the idea, and now is offering virtual girlfriends 
+
+## Immortality.digital
+
+- the website is dead
