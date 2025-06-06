@@ -30,11 +30,13 @@ https://virtperson.net/
 
 - Russian only
 
-# Dead or pivoted to another topic
-
 ## Storyfile
 
 https://www.storyfile.com/
+
+- seems to be a rather primitive offering (video recordings)
+
+# Dead or pivoted to another topic
 
 ## Replika
 
