@@ -1,3 +1,3 @@
-Here will be a list of pages.
+The list of pages:
 
 - [[Commercial companies about sideloading]]
