@@ -60,6 +60,12 @@ https://www.openhumans.org/
 
 - no sideloads, but offers personal data storage
 
+## Corticallabs
+
+https://corticallabs.com/
+
+- no sideloads, but offers computers that use actual biological neural networks
+
 # Dead or pivoted to another topic
 
 ## Replika
