@@ -53,3 +53,7 @@ https://replika.ai/
 ## Immortality.digital
 
 - the website is dead
+
+## Botify AI
+
+- dead
