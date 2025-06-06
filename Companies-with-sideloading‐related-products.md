@@ -9,6 +9,12 @@ https://www.delphi.ai/
 - They claim to support large amount of training data
 - In general, seems to be rather advanced.
 
+## Lifenaut
+
+https://lifenaut.com/
+
+- nonprofit
+
 ## Sensay
 
 https://sensay.io/
