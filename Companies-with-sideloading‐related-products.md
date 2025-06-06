@@ -35,6 +35,26 @@ Note: we don't necessarily endorse these companies. Just collecting the list of 
 
 - seems to be a rather primitive offering (video recordings)
 
+# General platforms that can be used for sideloading too
+
+## https://poe.com
+
+- free creation and hosting (it's the user who pays)
+- supports top AIs
+- large amount of data
+
+## https://character.ai/
+
+- free creation and hosting (it's the user who pays)
+- very stupid
+- very low amount of data
+
+## https://chatgpt.com/gpts
+
+- free creation, but has to be a paid user to host
+- supports top AIs
+- large amount of data
+
 # Additional services
 
 ## https://www.naturaumana.ai/
